@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morcego Aventureiro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="start-screen" class="screen visible">
+      <div class="panel">
+        <h1>Morcego Aventureiro 🦇</h1>
+        <p>
+          Colete insetos e evite obstáculos. 
+        </p>
+        <p>
+          Use as setas ou WASD para mover o morceguinho.
+        </p>
+        <div class="controls">
+          <label for="difficulty">Dificuldade:</label>
+          <select id="difficulty">
+            <option value="easy">Fácil</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Difícil</option>
+          </select>
+        </div>
+        <div class="objective-panel">
+          <h3>Objetivo</h3>
+          <p>Coletar <span id="objective-start">10</span> insetos para vencer.</p>
+          <small class="legend">Fácil: 8 • Normal: 10 • Difícil: 12</small>
+        </div>
+        <button id="start-btn" class="btn">Iniciar Jogo</button>
+      </div>
+    </div>
+    <div id="game-screen" class="screen">
+      <div id="game-area">
+        <div id="hud">
+          <div class="hud-item">Insetos: <span id="score">0</span></div>
+          <div class="hud-item">Vidas: <span id="lives">3</span></div>
+          <div class="hud-item">Tempo: <span id="time">30</span>s</div>
+          <div class="hud-item">Objetivo: <span id="objective">10</span></div>
+        </div>
+
+        <div id="bat" class="bat" aria-label="morcego" role="img"></div>
+      </div>
+    </div>
+    <div id="end-screen" class="screen">
+      <div class="panel">
+        <h2 id="end-title">Fim de Jogo</h2>
+        <p id="end-message"></p>
+        <button id="restart-btn" class="btn">Jogar novamente</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
